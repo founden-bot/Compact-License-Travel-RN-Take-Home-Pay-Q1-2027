@@ -1,0 +1,35 @@
+specialty_slug,specialty_name,role_group,open_jobs,jobs_with_pay,agencies,p25_weekly_usd,median_weekly_usd,p75_weekly_usd,market_verified,measured_at
+crna,Certified registered nurse anesthetist,nurse-practitioners,71,44,1,5565,6530,7060,False,2026-12-30T08:05:15.181Z
+neonatal-nurse-practitioner,Neonatal nurse practitioner,nurse-practitioners,10,10,2,4095,4150.5,4231,False,2026-12-30T08:05:15.181Z
+nurse-practitioner,Nurse practitioner,nurse-practitioners,56,25,3,3525,3550,3950,True,2026-12-30T08:05:15.181Z
+nurse-educator,Nurse educator,nurses,7,7,3,3323.5,3422,3697.5,True,2026-12-30T08:05:15.181Z
+nurse-manager,Nurse manager,nurses,58,54,13,2437.75,2941.5,3238,True,2026-12-30T08:05:15.181Z
+cath-lab-nurse,Cath lab nurse,nurses,1643,1434,20,2382.25,2558,2824.75,True,2026-12-30T08:05:15.181Z
+nurse-supervisor,Nurse supervisor,nurses,99,85,13,2217,2527,2707,True,2026-12-30T08:05:15.181Z
+infusion-nurse,Infusion nurse,nurses,179,157,17,2207,2432,2617,True,2026-12-30T08:05:15.181Z
+or-nurse,Operating room nurse,nurses,3422,2996,21,2143.75,2391,2663,True,2026-12-30T08:05:15.181Z
+labor-and-delivery-nurse,Labor and delivery nurse,nurses,1987,1831,20,2063.5,2388,2748.5,True,2026-12-30T08:05:15.181Z
+wound-care-nurse,Wound care nurse,nurses,104,96,16,2182.25,2376.5,2590.75,True,2026-12-30T08:05:15.181Z
+rn-case-manager,RN case manager,nurses,707,674,19,2089.5,2355,2640.75,True,2026-12-30T08:05:15.181Z
+endoscopy-nurse,Endoscopy nurse,nurses,331,314,18,2041.25,2312.5,2569,True,2026-12-30T08:05:15.181Z
+pediatric-nurse,Pediatric nurse,nurses,388,309,18,2048,2275,2487,True,2026-12-30T08:05:15.181Z
+nicu-nurse,NICU nurse,nurses,551,480,20,2014.5,2262,2516,True,2026-12-30T08:05:15.181Z
+home-health-nurse,Home health nurse,nurses,594,412,17,2060.5,2259.5,2526.5,True,2026-12-30T08:05:15.181Z
+icu-nurse,ICU nurse,nurses,5673,4973,21,1969,2200,2472,True,2026-12-30T08:05:15.181Z
+pacu-nurse,PACU nurse,nurses,893,813,21,1930,2175,2422,True,2026-12-30T08:05:15.181Z
+oncology-nurse,Oncology nurse,nurses,672,559,18,1958.5,2172,2432.5,True,2026-12-30T08:05:15.181Z
+er-nurse,Emergency room nurse,nurses,5718,5076,21,1952,2160,2367,True,2026-12-30T08:05:15.181Z
+ambulatory-care-nurse,Clinic nurse,nurses,246,236,16,1851.75,2145,2376.5,True,2026-12-30T08:05:15.181Z
+hospice-nurse,Hospice nurse,nurses,92,85,14,1989,2127,2418,True,2026-12-30T08:05:15.181Z
+telemetry-nurse,Telemetry nurse,nurses,6167,5317,21,1911,2117,2301,True,2026-12-30T08:05:15.181Z
+charge-nurse,Charge nurse,nurses,22,22,5,1964,2096.5,2521,True,2026-12-30T08:05:15.181Z
+registered-nurse,Registered nurse,nurses,3113,2646,21,1888,2081,2316,True,2026-12-30T08:05:15.181Z
+dialysis-nurse,Dialysis nurse,nurses,151,136,19,1863,2053,2138.5,True,2026-12-30T08:05:15.181Z
+med-surg-nurse,Med-surg nurse,nurses,4809,4166,20,1853,2051,2263,True,2026-12-30T08:05:15.181Z
+psychiatric-nurse,Psychiatric nurse,nurses,561,495,20,1804.5,2022,2172.5,True,2026-12-30T08:05:15.181Z
+mother-baby-nurse,Mother-baby nurse,nurses,272,251,18,1633,1937,2284,True,2026-12-30T08:05:15.181Z
+licensed-practical-nurse,Licensed practical nurse,nurses,784,644,19,1282,1462,1610,True,2026-12-30T08:05:15.181Z
+medication-aide,Medication aide,nursing-assistants,10,8,4,1073,1146,1308.5,True,2026-12-30T08:05:15.181Z
+dialysis-technician,Dialysis technician,nursing-assistants,7,7,6,1024,1071,1131,True,2026-12-30T08:05:15.181Z
+certified-nursing-assistant,Certified nursing assistant,nursing-assistants,374,293,11,894,1013,1160,True,2026-12-30T08:05:15.181Z
+patient-care-technician,Patient care technician,nursing-assistants,19,17,4,896,989,1017,True,2026-12-30T08:05:15.181Z
