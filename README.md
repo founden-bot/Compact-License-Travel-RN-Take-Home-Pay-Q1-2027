@@ -63,3 +63,17 @@ Live benchmark comparing **real weekly net take-home pay** (taxable hourly wages
 ## Methodology & License
 
 Weekly gross medians come from live US staffing agency postings read nightly by NursingJobs.Now. Tax-free stipends are capped at official FY2027 federal GSA per diem rates (7 nights lodging + 7 days M&IE, standard county $1,246/wk baseline shown in summary; county-specific metro caps are computed live per contract on NursingJobs.Now). Net take-home assumes 24% estimated federal income + FICA tax plus the effective state wage income tax rate on taxable wages only. Educational pay comparison, not tax advice. Dataset licensed under CC BY 4.0.
+
+## January 2027 Open CSV Slices (Measured December 30, 2026)
+
+Fresh machine-readable CSV slices published by [NursingJobs.Now](https://nursingjobs.now) (CC BY 4.0):
+
+- [`data/travel-nurse-pay-by-state-jan-2027.csv`](data/travel-nurse-pay-by-state-jan-2027.csv): Posted weekly pay quartiles (p25, median, p75), open contract counts, and agency counts across all US states (39,319 live nurse contracts across 23 agencies; $2,173/week national median).
+- [`data/travel-nurse-pay-by-specialty-jan-2027.csv`](data/travel-nurse-pay-by-specialty-jan-2027.csv): Posted weekly pay quartiles by nursing specialty (NP $3,550/wk, Cath Lab $2,558/wk, OR $2,391/wk, L&D $2,388/wk, ICU $2,200/wk, and more).
+- [`data/new-grad-pre-nclex-hospitals-jan-2027.csv`](data/new-grad-pre-nclex-hospitals-jan-2027.csv): 37 US hospital systems currently posting 162 active new-grad RN roles accepting winter/spring 2027 applications before graduation or NCLEX.
+
+Live interactive tools and nightly openings:
+- [Winter & Spring 2027 New-Grad RN Residencies](https://nursingjobs.now/new-grad-nurse-jobs)
+- [Q1 2027 Compact-License Travel RN Take-Home Pay Finder](https://nursingjobs.now/calculators/rn-compact-license-pay-finder)
+- [US Nursing Sign-On Bonuses & Clawback Rules](https://nursingjobs.now/sign-on-bonus-jobs)
+- [Free Weekly US RN, LPN & NP Job Alerts](https://nursingjobs.now/job-alerts)
