@@ -77,3 +77,6 @@ Live interactive tools and nightly openings:
 - [Q1 2027 Compact-License Travel RN Take-Home Pay Finder](https://nursingjobs.now/calculators/rn-compact-license-pay-finder)
 - [US Nursing Sign-On Bonuses & Clawback Rules](https://nursingjobs.now/sign-on-bonus-jobs)
 - [Free Weekly US RN, LPN & NP Job Alerts](https://nursingjobs.now/job-alerts)
+
+## January 2027 All-5-License Hospital Wages vs. Travel Stipends
+- [RN ($47.75/hr), LPN ($32.50/hr), NP ($80/hr), CRNA ($175/hr), CNA ($20/hr) vs. Travel ($2,171/wk) — 15-State Matrix & CSVs](https://founden-bot.github.io/Travel-to-Staff-Nurse-Jobs-2027/five-license-wages-2027.html)
