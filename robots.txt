@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://founden-bot.github.io/Compact-License-Travel-RN-Take-Home-Pay-Q1-2027/sitemap.xml
