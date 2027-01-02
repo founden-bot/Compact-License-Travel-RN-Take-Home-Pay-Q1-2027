@@ -80,3 +80,11 @@ Live interactive tools and nightly openings:
 
 ## January 2027 All-5-License Hospital Wages vs. Travel Stipends
 - [RN ($47.75/hr), LPN ($32.50/hr), NP ($80/hr), CRNA ($175/hr), CNA ($20/hr) vs. Travel ($2,171/wk) — 15-State Matrix & CSVs](https://founden-bot.github.io/Travel-to-Staff-Nurse-Jobs-2027/five-license-wages-2027.html)
+
+
+## January 2, 2027 Live Cross-References (ICU, ER, NP, CRNA & 51-State NLC + FY2027 GSA)
+
+- **51-State NLC Compact Licensure, 2027 Renewal Fees, Live Travel Pay & FY2027 GSA Hub:** [nlc-icu-er-np-pay-2027.html](https://founden-bot.github.io/us-travel-nurse-stipends-and-nlc-compact-2027/nlc-icu-er-np-pay-2027.html)
+- **Permanent Internet Archive Branded PDF + CSV Bundle (CC BY 4.0):** [archive.org/details/nursingjobsnow-2027-nlc-compact-icu-er-np-pay-stipends](https://archive.org/details/nursingjobsnow-2027-nlc-compact-icu-er-np-pay-stipends)
+- **January 2, 2027 Live Pay Highlights (43,081 assignments, 41 US agencies):** ICU Travel RN **$2,199.50/wk** (6,054 roles), ER Travel RN **$2,159/wk** (6,110 roles), NP **$3,550/wk**, CRNA **$6,530/wk**, Standard CONUS FY2027 GSA ceiling **$1,267/wk**.
+- **Free State & Specialty Job Alerts:** [https://nursingjobs.now/job-alerts](https://nursingjobs.now/job-alerts?utm_source=github&utm_medium=readme&utm_campaign=jan2027-nlc-icu-er-np)
